@@ -97,3 +97,9 @@ Le site statique utilise Leaflet et OpenStreetMap ; le fond cartographique n'est
 Les notebooks, l'acquisition réelle et le parcours navigateur de bout en bout restent à valider avant la séance. Ne jamais publier de secrets d'API dans ce dépôt public.
 
 Pour déployer le site : Settings → Pages → Deploy from a branch → main → / (root).
+
+## Espace enseignant
+
+[Dashboard enseignant — performances de détection en direct](https://hereariim.github.io/BEE-Ecosystem-Lab/dashboard.html)
+
+Session : `BEE-TURTLE-2026`. Connexion Firebase enseignant requise. Le lien n’est pas affiché dans le site étudiant.
